@@ -227,29 +227,64 @@ nav ul a:hover::after {
     color: var(--white);
 }
 
-.hero-bg {
+
+/* HOMEPAGE HERO BACKGROUND */
+
+.hero.hero-home {
+    position: relative;
+    width: 100%;
+    min-height: 650px;
+    height: 48vw;
+    max-height: 760px;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.hero.hero-home .hero-bg {
     position: absolute;
     inset: 0;
     width: 100%;
     height: 100%;
-    background-image: url("../images/desjew6.jpg");
-    background-size: cover;
-    background-position: center center;
-    background-repeat: no-repeat;
-    z-index: 0;
+    background-image: url("/amore-/images/desjew6.jpg") !important;
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    z-index: -2;
 }
 
-.hero-overlay {
+.hero.hero-home .hero-overlay {
     position: absolute;
     inset: 0;
-    z-index: 1;
     background: linear-gradient(
         90deg,
-        rgba(30, 22, 19, 0.60) 0%,
-        rgba(30, 22, 19, 0.30) 48%,
-        rgba(30, 22, 19, 0.05) 100%
+        rgba(30, 22, 19, 0.48),
+        rgba(30, 22, 19, 0.15),
+        rgba(30, 22, 19, 0.02)
     );
+    z-index: -1;
 }
+
+.hero.hero-home .hero-copy {
+    position: relative;
+    z-index: 2;
+}
+
+.hero.hero-home .hero-index {
+    position: absolute;
+    z-index: 2;
+}
+
+@media (max-width: 600px) {
+    .hero.hero-home {
+        min-height: 540px;
+        height: 75vh;
+    }
+
+    .hero.hero-home .hero-bg {
+        background-position: center center !important;
+    }
+}
+
 
 .hero-copy {
     position: relative;
